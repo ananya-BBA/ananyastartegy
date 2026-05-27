@@ -1,0 +1,8 @@
+# Netlify Redirects — ananyastrategy.netlify.app
+# Ensures PDF paths resolve correctly
+
+# Catch any direct PDF URL attempts at root and redirect to assets/pdfs/
+/*.pdf  /assets/pdfs/:splat  200
+
+# SPA fallback — serve index.html for any unmatched route
+/*  /index.html  200
